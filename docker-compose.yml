@@ -1,0 +1,12 @@
+version: "3.11"
+
+services:
+  api:
+    build: ./services/api
+    ports:
+      - "8420:8420"
+    environment:
+      COPILOT_HOST: 0.0.0.0
+    volumes:
+      - ./services/api:/app
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8420 --reload

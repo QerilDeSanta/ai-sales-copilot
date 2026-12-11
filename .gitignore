@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+# virtualenvs: covers .venv, .venv2, .venv2.broken-*, venv, env
+.venv*/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Rust
+target/
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+.vs/
+*.swp
+
+# Secrets (model API keys) -- never commit
+secrets/keys.json
+.env
+.env.local
+*.pem
+*.key
+
+# Local caches (big)
+.hf-cache/
+.npm-cache/
+.bench-qdrant/
+.bench-qdrant-copy/
+.qdrant/
+services/api/demo/sim/fragments/
+
+# Logs / temp artifacts (may contain request URLs with tokens)
+*.log
+*.err
+services/api/e2e_out.txt
+services/api/selftest_*.txt
+services/api/dbg_out.txt
+pip-*/
+pytest-of-*/
+secrets/settings.json
+verify_r1.txt
+
+# Local runtime data (sqlite db, recordings, vector store)
+*.db
+*.sqlite3
+*.wav
+!services/api/demo/**/*.wav
+services/api/recordings/
+
+# OS
+.DS_Store
+Thumbs.db

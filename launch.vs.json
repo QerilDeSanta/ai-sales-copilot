@@ -1,0 +1,19 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "python",
+      "name": "API: uvicorn (backend debug)",
+      "project": "services\\api\\run.py",
+      "interpreter": {
+        "path": "services\\api\\.venv\\Scripts\\python.exe"
+      },
+      "workingDirectory": "services\\api",
+      "env": {
+        "COPILOT_STT_PROVIDER": "whisper",
+        "COPILOT_HINT_PROVIDER": "giga"
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "m_ok",
+    "channel": "manager",
+    "start": 0.0,
+    "end": 7.656,
+    "kind": "phrase"
+  },
+  {
+    "id": "m_disc",
+    "channel": "manager",
+    "start": 8.006,
+    "end": 15.135,
+    "kind": "phrase"
+  },
+  {
+    "id": "m_process",
+    "channel": "manager",
+    "start": 15.735,
+    "end": 21.37,
+    "kind": "phrase"
+  },
+  {
+    "id": "m_pain",
+    "channel": "manager",
+    "start": 21.72,
+    "end": 27.083,
+    "kind": "phrase"
+  },
+  {
+    "id": "m_pitch",
+    "channel": "manager",
+    "start": 27.683,
+    "end": 33.865,
+    "kind": "phrase"
+  },
+  {
+    "id": "m_close",
+    "channel": "manager",
+    "start": 34.215,
+    "end": 39.896,
+    "kind": "phrase"
+  },
+  {
+    "id": "c_ok",
+    "channel": "client",
+    "start": 1.0,
+    "end": 5.849,
+    "kind": "phrase"
+  },
+  {
+    "id": "bc1",
+    "channel": "client",
+    "start": 2.6,
+    "end": 2.953,
+    "kind": "backchannel"
+  },
+  {
+    "id": "c_process",
+    "channel": "client",
+    "start": 4.7,
+    "end": 10.339,
+    "kind": "phrase"
+  },
+  {
+    "id": "bc2",
+    "channel": "client",
+    "start": 6.2,
+    "end": 6.569,
+    "kind": "backchannel"
+  },
+  {
+    "id": "c_cycle",
+    "channel": "client",
+    "start": 9.4,
+    "end": 15.532,
+    "kind": "phrase"
+  },
+  {
+    "id": "bc3",
+    "channel": "client",
+    "start": 12.4,
+    "end": 12.869,
+    "kind": "backchannel"
+  },
+  {
+    "id": "c_pitch",
+    "channel": "client",
+    "start": 13.1,
+    "end": 17.831,
+    "kind": "phrase"
+  },
+  {
+    "id": "bc4",
+    "channel": "client",
+    "start": 16.3,
+    "end": 16.653,
+    "kind": "backchannel"
+  },
+  {
+    "id": "bc5",
+    "channel": "client",
+    "start": 19.5,
+    "end": 19.869,
+    "kind": "backchannel"
+  }
+]
